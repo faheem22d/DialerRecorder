@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#3700B3"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📞 DialerRecorder"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnRecordings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📁 Recordings"
+            android:textColor="#FFFFFF"
+            android:background="@android:color/transparent"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#E8F5E9"
+        android:padding="10dp"
+        android:text="⏳ Setting up..."
+        android:textColor="#2E7D32"
+        android:textSize="13sp"
+        android:gravity="center"/>
+
+    <!-- Number Display -->
+    <TextView
+        android:id="@+id/tvNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:text=""
+        android:hint="Enter number"
+        android:textSize="32sp"
+        android:gravity="center"
+        android:textColor="#212121"
+        android:inputType="none"/>
+
+    <!-- Dialpad -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:padding="16dp">
+
+        <Button android:id="@+id/btn1" android:text="1" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn2" android:text="2" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn3" android:text="3" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+
+        <Button android:id="@+id/btn4" android:text="4" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn5" android:text="5" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn6" android:text="6" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+
+        <Button android:id="@+id/btn7" android:text="7" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn8" android:text="8" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn9" android:text="9" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+
+        <Button android:id="@+id/btnStar" android:text="*" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btn0" android:text="0" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+        <Button android:id="@+id/btnHash" android:text="#" android:layout_width="0dp"
+            android:layout_columnWeight="1" android:layout_margin="4dp" android:textSize="22sp"/>
+
+    </GridLayout>
+
+    <!-- Call + Delete buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnCall"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="📞"
+            android:textSize="28sp"
+            android:backgroundTint="#4CAF50"
+            android:layout_margin="16dp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="⌫"
+            android:textSize="24sp"
+            android:backgroundTint="#9E9E9E"
+            android:layout_margin="16dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
